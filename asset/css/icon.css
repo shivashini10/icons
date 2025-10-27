@@ -1,0 +1,17 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+.fs-3{font-size: 3rem;}
+.text-orange{color: orange;}
+
+.w-150{width:150px;}
+.h-150{height: 150px;}
+.bg-blueviolet{background-color:blueviolet;}
+.d-inline-block{display: inline-block;}
+.py-25{padding-top:40px; padding-bottom:25px;}
+.px-15{padding-right:15px; padding-left:15px;}
+.text-align-center{text-align: center;}
+
+.d-flex{display: flex;}
+.d-flex-justify-content-space-evenly{justify-content:space-evenly;}
